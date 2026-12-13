@@ -9,6 +9,7 @@ Command to show the result
 	.\hashcat.exe -m 22000 .\capture.hc22000 --show
 
 Hashcat result
+
 	Optimizers applied:
 	* Zero-Byte
 	* Brute-Force
