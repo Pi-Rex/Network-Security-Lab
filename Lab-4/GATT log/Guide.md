@@ -11,6 +11,9 @@ Wireshark filter:
 Inspecting the Bluetooth Low Energy Link Layer > Link Layer Data > Access Address the CONNECT_IND packet
 We find as Access Address 0x94C92229 to be replaced in the python script.
 
+	# In the python file:
+	TARGET_ACCESS_ADDRESS = 0x94C92229
+
 Wireshark filter:
 
 	btle.access_address == 0x94c92229 && btatt.opcode == 0x09
@@ -18,6 +21,15 @@ Wireshark filter:
 We expand the packet 26 and find as Characteristic Value Handle 0x003b associated to the UUID 6e400001-b5a3-f393-e0a9-e50e24dc4179.
 Replace the Characteristic Value Handle 0x003b in LOG_HANDLE in the python script.
 
+	#In the python file:
+	LOG_HANDLE = 0x003B
+
+Final python configuration:
+
+	TARGET_ACCESS_ADDRESS = 0x94C92229
+	LOG_HANDLE = 0x003B
+
+Now we run the python script.
 Analyzing the result of the python script:
 
 	RECONSTRUCTED LOG
