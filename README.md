@@ -69,8 +69,11 @@ The exercises make use of different tools and technologies, including:
 
 ### Lab 1
 
-- [Exercise 1](Lab1/Exercise1/)
-- [Exercise 2](Lab1/Exercise2/)
+- [Exercise 1](Lab-1/TCP%3A%20line-based%20server/)
+- [Exercise 2](Lab1-1/HTTP%3A%20mini%20API/)
+- [Exercise 3](Lab-1/HTTPS%3A%20TLS%2C%20session%20and%20mTLS/)
+- [Exercise 4](Lab1-1/HTTP3%3A%20QUIC/)
+- [Exercise 5](Lab-1/Onion%3A%20hidden%20service/)
 
 ### Lab 2
 
