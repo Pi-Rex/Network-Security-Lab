@@ -1,4 +1,4 @@
-Convert the capture in hc22000 file
+Convert the capture-5.pcap in hc22000 file
 
 Hashcat command
 	
@@ -48,4 +48,5 @@ To filter the HTTP REQUESTS
 Wireshark filter:
 	
 	wlan.sa == a4:83:e7:05:fe:76 && http.request
-The one with the command POST gives us the flag
+The one with the command POST gives us the flag 
+	netsec{07b881c90055562ab574a0441c36922a}
