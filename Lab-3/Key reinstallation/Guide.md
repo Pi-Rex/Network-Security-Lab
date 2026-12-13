@@ -18,12 +18,9 @@ Packet 196, 364, 34 are the message 3
 
 We retrieve the MAC address of the CLIENT
 
-Find the reused CCMP packet numbers
-wireshark command:
+	8c:85:90:6d:80:57
 
-	wlan.fc.protected == 1 && wlan.ta == CLIENT_MAC (00:1a:1e:6d:ef:9b (HewlettPacka_6d:ef:9b))
-
-To identify the employee traffic
+Now we find the reused CCMP packet numbers identifing the employee traffic
 Wireshark filter:
 
 	wlan.fc.protected == 1 && wlan.ta == 8c:85:90:6d:80:57
