@@ -64,3 +64,15 @@ The exercises make use of different tools and technologies, including:
 4. Follow the documented commands and analysis steps to reproduce the results.
 
 **Note:** Some exercises require the original network capture files (`.pcap` / `.pcapng`) or other input files. These should be placed in the appropriate exercise folder before running the scripts.
+
+## Exercises
+
+### Lab 1
+
+- [Exercise 1](Lab1/Exercise1/)
+- [Exercise 2](Lab1/Exercise2/)
+
+### Lab 2
+
+- [Exercise 1](Lab2/Exercise1/)
+- [Exercise 2](Lab2/Exercise2/)
