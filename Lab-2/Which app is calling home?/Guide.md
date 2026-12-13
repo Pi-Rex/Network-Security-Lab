@@ -9,7 +9,7 @@ tshark command:
     -e tls.handshake.extensions_server_name `
     -e tls.handshake.ja4 `
     > clienthello.txt
-It creates a file clienthello.txt were we can find the extracted iformations
+It creates a file clienthello.txt were we can find the extracted informations
 
 We search syncbridge.example to find the reference connection
 The reference fingerprint is t13d1516h2_8daaf6152771_9829734ff3cf
