@@ -1,6 +1,6 @@
 import struct
 
-PCAP_FILE = "Task_1//capture-5.pcap"
+PCAP_FILE = "capture-5.pcap"
 
 TARGET_ACCESS_ADDRESS = 0x94C92229
 LOG_HANDLE = 0x003B
