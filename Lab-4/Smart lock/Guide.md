@@ -9,8 +9,10 @@ We find for "Sent Write Request" a Handle = 0x0035 or a Handle =0x0037 (COMMAND_
 We find for "Rcvd Handle Value Notification" a Handle = 0x0034 or Handle = 0x0039 (STATUS_HANDLE in the python script). We can use it one of the two.
 
 Wireshark command:
+
 	btatt.opcode == 0x12 
 	-> filters BLE Write Request
+
 We take the value = 4dd4cad775f129545a9967
 
 Wireshak command:
