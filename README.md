@@ -13,21 +13,38 @@ The repository is organized into folders, one for each lab exercise.
 ```text
 Network-Security-Lab/
 │
-├── Lab1/
+├── Lab-1/
 │   ├── Exercise1/
 │   │   ├── ...
 │   │   └── README.md
 │   │
 │   └── Exercise2/
+│   │   ├── ...
+│   │   └── README.md
+│   │ 
+│   ├── Exercise3/
+│   │   ├── ...
+│   │   └── README.md
+│   │
+│   ├── Exercise4/
+│   │   ├── ...
+│   │   └── README.md
+│   │
+│   └── Exercise5/
 │       ├── ...
 │       └── README.md
 │
-├── Lab2/
+├── Lab-2/
 │   ├── Exercise1/
 │   └── Exercise2/
 │
-├── Lab3/
-│   └── ...
+├── Lab-3/
+│   ├── Exercise1/
+│   └── Exercise2/
+│
+├── Lab-4/
+│   ├── Exercise1/
+│   └── Exercise2/
 │
 └── README.md
 ```
