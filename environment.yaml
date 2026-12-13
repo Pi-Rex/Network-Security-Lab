@@ -1,0 +1,11 @@
+name: NetSec_Lab
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.15.2
+  - aioquic
+  - scapy
+  - pandas
+  - matplotlib
+  - scikit-learn
