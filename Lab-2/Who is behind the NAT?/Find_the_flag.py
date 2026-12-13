@@ -17,7 +17,7 @@ import re
 # CONFIGURATION
 # ============================================================
 
-PCAP_FILE = "Punto1/capture-5.pcap" # file path
+PCAP_FILE = "capture-5.pcap" # file path
 
 TARGET_REQUEST = b"POST /admin/login" 
 
