@@ -56,9 +56,7 @@ Each exercise folder contains the resources needed to understand and reproduce i
 Depending on the nature of the task, you may find:
 
 - **Source code:** Python scripts or other code developed to automate the analysis or solve the exercise.
-- **Wireshark analysis:** A schematic guide describing the filters, packets, fields, and analysis steps used to obtain the solution.
-- **TShark commands:** Commands used to extract and analyze relevant information from network captures.
-- **Solution documentation:** Explanations of the approach, the reasoning behind the solution, and the final result.
+- **Guide** A schematic guide that illustrate the steps done to obtain the solution.
 
 When an exercise requires packet inspection, the documentation focuses on the relevant steps rather than simply providing the final answer. This makes it easier to reproduce the analysis independently.
 
