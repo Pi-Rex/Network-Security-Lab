@@ -80,12 +80,12 @@ The exercises make use of different tools and technologies, including:
 - [Exercise 1 - "Who is behind the NAT?"](Lab-2/Exercise1/)
 - [Exercise 2 - "Which app is calling home?"](Lab-2/Exercise2/)
 
-- ### Lab 3
+### Lab 3
 
 - [Exercise 1 - "Crack the office Wi-Fi"](Lab-3/Exercise1/)
 - [Exercise 2 - "Key reinstallation"](Lab-3/Exercise2/)
 
-- ### Lab 4
+### Lab 4
 
 - [Exercise 1 - "GATT log"](Lab-4/Exercise1/)
 - [Exercise 2 - "Smart lock"](Lab-4/Exercise2/)
