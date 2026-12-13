@@ -11,16 +11,27 @@ import zlib
 #====== Configuration ====== 
 #===========================
 
+#For the server
 HOST = "0.0.0.0"
 PORT = 9101
 
+COMMAND_HANDLE = 0x0037
+STATUS_HANDLE = 0x0034 # or use 0x0039
+OP_UNLOCK = 0x01
+
+#For the KEY calculation
+CIPHERTEXT = "4dd4cad775f129545a9967"
+CHALLENGE = "528c0a48"
+COUNTER = 0x001f
+
+# Start above the highest counter observed in the capture
+next_counter = 0x26
 
 #Key calculation 
-ciphertext = bytes.fromhex("4dd4cad775f129545a9967")
-
-challenge = bytes.fromhex("528c0a48")
-counter = (0x001f).to_bytes(2, "little")
-opcode = bytes([0x01])
+ciphertext = bytes.fromhex(CIPHERTEXT)
+challenge = bytes.fromhex(CHALLENGE)
+counter = (COUNTER).to_bytes(2, "little")
+opcode = bytes([OP_UNLOCK])
 data = opcode + counter + challenge
 
 crc = zlib.crc32(data) & 0xffffffff
@@ -37,16 +48,6 @@ key = bytes(
 print ("key:", key.hex())
 
 KEY = bytes.fromhex(key.hex())
-
-
-COMMAND_HANDLE = 0x0037
-STATUS_HANDLE = 0x0034
-
-OP_UNLOCK = 0x01
-
-# Start above the highest counter observed in the capture
-
-next_counter = 0x26
  
 
 #=======================
