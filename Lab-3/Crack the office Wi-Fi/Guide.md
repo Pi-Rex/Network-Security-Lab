@@ -1,6 +1,6 @@
 Convert the capture-5.pcap in hc22000 file
 
-Hashcat command
+To start the hashcat crack open the terminal in the Hashcat's folder end run this prompt:
 	
 	.\hashcat.exe -m 22000 -a 3 .\capture.hc22000 'Acme?d?d?d?d?d?d'
 
