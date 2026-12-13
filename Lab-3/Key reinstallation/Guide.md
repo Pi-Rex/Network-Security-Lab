@@ -29,7 +29,16 @@ Wireshark filter:
 	wlan.fc.protected == 1 && wlan.ta == 8c:85:90:6d:80:57
 -> wlan.ta = CLIENT_MAC
 
-We have to chose the two frames with same CCMP Initialization Vector and same source address with major difference of length
-In this case the frame 206 and frame 455
+We have to chose the two frames with same CCMP Initialization Vector and same source address with major difference of length.
+In this case the frame 206 and frame 455.
 
-We put the data of the two frames in the python script and we retrieve the flag
+The python configuration will be:
+
+	frame_number_1 = 206
+	frame_number_2 = 455
+
+Running the python script we are able to retrieve the flag.
+
+Result:
+
+	user=m.rossi&password=netsec{07fe98579a43d845136a7995a309ce35}
