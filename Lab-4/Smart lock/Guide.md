@@ -60,6 +60,10 @@ The final configuration in the python script will be:
 	# Start above the highest counter observed in the capture
 	next_counter = 0x26
 
-Now we can run the python script [Smart_lock_server.py](Lab-4/Smart lock/Smart_lock_server.py) and retreave the flag.
+Now we can run the python script
+
+[Smart_lock_server.py](Lab-4/Smart lock/Smart_lock_server.py)
+
+and retreave the flag.
 
 
