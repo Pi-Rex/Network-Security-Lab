@@ -1,7 +1,7 @@
 from scapy.all import rdpcap, Dot11CCMP
 
 # Path to the PCAP file
-pcap_file = "Punto2//capture-5.pcap"
+pcap_file = "capture-5.pcap"
 
 # Number of the frame to extract (Wireshark numbering starts at 1)
 frame_number_1 = 206
