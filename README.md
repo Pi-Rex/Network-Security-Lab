@@ -49,8 +49,6 @@ Network-Security-Lab/
 └── README.md
 ```
 
-*The structure above is illustrative and may differ from the actual repository.*
-
 ## Exercises
 
 Each exercise folder contains the resources needed to understand and reproduce its solution.
@@ -80,7 +78,7 @@ The exercises make use of different tools and technologies, including:
 3. Check the source code and install any required dependencies.
 4. Follow the documented commands and analysis steps to reproduce the results.
 
-**Note:** Some exercises require the original network capture files (`.pcap` / `.pcapng`) or other input files. These should be placed in the appropriate exercise folder before running the scripts.
+**Note:** Some exercises require the original network capture files (`.pcap`) or other input files. These should be placed in the appropriate exercise folder before running the scripts.
 
 ## Exercises
 
