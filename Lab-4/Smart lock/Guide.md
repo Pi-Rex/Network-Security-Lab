@@ -1,8 +1,6 @@
-
-Wireshark command: 
+We inspect the Bluetooth Attribute Protocol packets using the Wireshark filter: 
 
 	btatt
--> inspect Bluetooth Attribute Protocol packets
 
 We find for "Sent Write Request" a Handle =0x0037 (COMMAND_HANDLE in the python script).
 We find for "Rcvd Handle Value Notification" Handle = 0x0039 (STATUS_HANDLE in the python script). We can use it one of the two.
