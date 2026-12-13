@@ -19,7 +19,7 @@ Wireshark command:
 We take the value = 4dd4cad775f129545a9967
 	
 	# In the python file
-	ciphertext = bytes.fromhex("4dd4cad775f129545a9967")
+	CIPHERTEXT = "4dd4cad775f129545a9967"
 
 Wireshak command:
 
@@ -28,7 +28,7 @@ Wireshak command:
 We find the value = 528c0a48 (associated with the Write Request that is sent after)
 	
 	# In the python file 
-	challenge = bytes.fromhex("528c0a48")
+	CHALLENGE = "528c0a48"
 
 Wireshak command:
 
@@ -37,7 +37,7 @@ Wireshak command:
 We find value = 1f00 (associated to the Sent Write Request sent before). The first two cipher represent the couter_value-1.
 
 	# In python
-	counter = (0x001f).to_bytes(2, "little")
+	COUNTER = 0x001f
 
 Wireshak command:
 
