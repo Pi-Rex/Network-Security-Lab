@@ -55,8 +55,7 @@ In wireshark we go in
 	
 	Edit → Preferences → Protocols → IEEE 802.11
 
-To filter the HTTP REQUESTS
-Wireshark filter:
+We filter the HTTP REQUESTS using the Wireshark filter:
 	
 	http.request
 The one with the command POST gives us the flag 
