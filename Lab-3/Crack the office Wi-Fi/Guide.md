@@ -37,18 +37,28 @@ Hashcat result
 	Candidate.Engine.: Device Generator
 	Candidates.#01...: Acme196273 -> Acme739738
 
-We find 2 possible passwords:
-Acme457020
-Acme170277
+ The fifth field contains the SSID in hexadecimal:
+
+	41636d652d57694669
+
+Decoding it we obtain:
+
+	Acme-WiFi
+
+We find 2 possible passwords associated to the SSID Acme-WiFi:
+	
+	Acme457020
+	Acme170277
 
 We decrypt the packets and search the key
-In wireshark we go in Edit → Preferences → Protocols → IEEE 802.11
-
+In wireshark we go in 
+	
+	Edit → Preferences → Protocols → IEEE 802.11
 
 To filter the HTTP REQUESTS
 Wireshark filter:
 	
-	wlan.sa == a4:83:e7:05:fe:76 && http.request
+	http.request
 The one with the command POST gives us the flag 
 
 	netsec{07b881c90055562ab574a0441c36922a}
