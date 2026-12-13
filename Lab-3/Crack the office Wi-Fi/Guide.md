@@ -49,4 +49,5 @@ Wireshark filter:
 	
 	wlan.sa == a4:83:e7:05:fe:76 && http.request
 The one with the command POST gives us the flag 
+
 	netsec{07b881c90055562ab574a0441c36922a}
