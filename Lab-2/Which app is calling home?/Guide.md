@@ -13,7 +13,7 @@ We run this tshark command:
     > clienthello.txt
 It creates a file *clienthello.txt* were we can find the extracted informations.
 
-To find the reference connection we search in *clienthello.txt*:
+To find the reference connection we search in [clienthello.txt](Lab-2/Which%20app%20is%20calling%20home%3F/clienthello.txt):
 
     syncbridge.example 
     
