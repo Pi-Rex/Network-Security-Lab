@@ -28,19 +28,18 @@ We obtain:
 Or we can do the same using this wireshark filter
 
 	eapol
-end search for the destination address of the message 3
+and search for the destination address of the message 3
 
-Packet 196, 364, 34 are the message 3
+Packet 34, 196, 364 are the message 3
 
-We retrieve the MAC address of the CLIENT
+The MAC address of the CLIENT associated to the retransmitted message is:
 
 	8c:85:90:6d:80:57
 
-Now we find the reused CCMP packet numbers identifing the employee traffic
-Wireshark filter:
+Now we find the reused CCMP packet numbers identifing the employee traffic using this Wireshark filter:
 
 	wlan.fc.protected == 1 && wlan.ta == 8c:85:90:6d:80:57
--> wlan.ta = CLIENT_MAC
+-> wlan.ta == CLIENT_MAC
 
 We have to chose the two frames with same CCMP Initialization Vector and same source address with major difference of length.
 In this case the frame 206 and frame 455.
