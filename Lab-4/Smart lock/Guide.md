@@ -1,3 +1,5 @@
+# Smart lock
+### Follow these steps to arrive at the solution.
 We inspect the Bluetooth Attribute Protocol packets using the Wireshark filter: 
 
 	btatt
