@@ -14,39 +14,61 @@ The repository is organized into folders, one for each lab exercise.
 Network-Security-Lab/
 │
 ├── Lab-1/
-│   ├── Exercise1/
-│   │   ├── ...
+│   ├── TCP: line-based server/
+│   │   ├── TCP_Server.py
 │   │   └── README.md
 │   │
-│   └── Exercise2/
-│   │   ├── ...
+│   └── HTTP: mini API/
+│   │   ├── HTTP_Server.py
 │   │   └── README.md
 │   │ 
-│   ├── Exercise3/
-│   │   ├── ...
+│   ├── HTTPS: TLS, session and mTLS/
+│   │   ├── HTTPs_server.py
+│   │   ├── ca.crt
+│   │   ├── server.crt
+│   │   ├── server.key
 │   │   └── README.md
 │   │
-│   ├── Exercise4/
-│   │   ├── ...
+│   ├── HTTP3: QUIC/
+│   │   ├── QUIC_Server.py
+│   │   ├── cert.pem
+│   │   ├── key.pem
 │   │   └── README.md
 │   │
-│   └── Exercise5/
-│       ├── ...
+│   └── Onion: hidden service/
+│       ├── TOR.py
 │       └── README.md
 │
 ├── Lab-2/
-│   ├── Exercise1/
-│   └── Exercise2/
+│   ├── Who is behind the NAT?/
+│   |   ├── Find_the_flag.py
+│   |   ├── capture-5.pcap
+│   |   └── README.md
+|   |
+│   └── Which app is calling home?/
+│       ├── Guide.md
+│       ├── capture-5.pcap
+│       ├── clienthello.txt
+│       └── README.md
 │
 ├── Lab-3/
-│   ├── Exercise1/
-│   └── Exercise2/
+│   ├── Crack the office Wi-Fi/
+│   |   ├── Guide.md
+│   |   ├── capture-5.pcap
+│   |   └── capture.hc22000
+|   |
+│   └── Key reinstallation/
+│       ├── Guide.md
+│       ├── capture-5.pcap
+│       └── XOR.py
 │
 ├── Lab-4/
-│   ├── Exercise1/
-│   └── Exercise2/
+│   ├── [GATT log/](Lab-4/GATT%20log/)
+│   └── [Smart lock/](Lab-4/Smart%20lock/)
 │
 └── README.md
+│
+└── Environment.yaml
 ```
 
 ## Exercises
