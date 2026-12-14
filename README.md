@@ -92,7 +92,7 @@ The exercises make use of different tools and technologies, including:
 - **Wireshark** – graphical packet inspection and protocol analysis.
 - **TShark** – command-line packet analysis and filtering.
 - **TOR** – create and run an onion service (needed only for the [*Lab-1/Onion: hidden service*](Lab-1/Onion%3A%20hidden%20service/).
-- **Hashcat** – command-line password cracker (needed only for the [*Lab-3/Crack the office Wi-Fi*](Lab-3/Crack%20the%20office%20Wi-Fi/)).
+- **Hashcat** – command-line password cracker (needed only for the [*Lab-3/Crack the office Wi-Fi*](Lab-3/Crack%20the%20office%20Wi-Fi/).
 - **Networking and security protocols** – TCP/IP, TLS, HTTPS, QUIC, WPA2, Bluetooth Low Energy (BLE), and others.
 
 ## How to Use This Repository
