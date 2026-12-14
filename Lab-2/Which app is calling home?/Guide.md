@@ -15,7 +15,11 @@ It creates a file *clienthello.txt* were we can find the extracted informations.
 
 To find the reference connection we search in [clienthello.txt](clienthello.txt):
 
-    syncbridge.example 
+    syncbridge.example
+
+We obtain:
+
+    105	1464	10.20.0.17	ba5d1c.syncbridge.example	t13d1516h2_8daaf6152771_9829734ff3cf
     
 The reference fingerprint is:
 
