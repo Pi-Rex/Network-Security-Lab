@@ -5,16 +5,19 @@ We use this Wireshark filter to find the target sensor:
 
 	btcommon.eir_ad.entry.device_name == "ENV-MeetingRoom"
 
-Source: 
+The Source address is: 
 
 	LynxInnovati_9:29:fd (c4:7c:8d:19:29:fd)
 
-Wireshark filter:
+We use this Wireshark filter to display the BLE advertising packets sent:
 
 	btle.advertising_address == c4:7c:8d:19:29:fd
 
-Inspecting the Bluetooth Low Energy Link Layer > Link Layer Data > Access Address the CONNECT_IND packet
-We find as Access Address 0x94C92229 to be replaced in the python script.
+Inspecting the Bluetooth Low Energy Link Layer -> Link Layer Data -> Access Address the CONNECT_IND packet
+We find as Access Address 
+	
+	0x94C92229 
+to be replaced in the python script.
 
 	# In the python file:
 	TARGET_ACCESS_ADDRESS = 0x94C92229
@@ -34,7 +37,7 @@ Final python configuration:
 	TARGET_ACCESS_ADDRESS = 0x94C92229
 	LOG_HANDLE = 0x003B
 
-Now we run the python script Extract_Fragments.py.
+Now we run the python script [Extract_Fragments.py](Lab-4/GATT%20log/Extract_Fragments.py).
 
 Analyzing the result of the python script:
 
