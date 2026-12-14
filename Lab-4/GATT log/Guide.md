@@ -37,7 +37,7 @@ Final python configuration:
 	TARGET_ACCESS_ADDRESS = 0x94C92229
 	LOG_HANDLE = 0x003B
 
-Now we run the python script [Extract_Fragments.py](Lab-4/GATT%20log/Extract_Fragments.py).
+Now we run the python script [Extract_Fragments.py](Extract_Fragments.py).
 
 Analyzing the result of the python script:
 
