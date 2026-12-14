@@ -3,6 +3,8 @@
 
 First we convert *capture-5.pcap* in a .hc22000 file called *capture.hc22000* (you can find the converted file in the folder).
 
+We put *capture.hc22000* in the Hashcat's folder.
+
 To start the hashcat crack we open the terminal in the Hashcat's folder and we run this prompt:
 	
 	.\hashcat.exe -m 22000 -a 3 .\capture.hc22000 'Acme?d?d?d?d?d?d'
