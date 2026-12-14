@@ -33,8 +33,8 @@ LOG_HANDLE = 0x003B
 ```
 Final python configuration:
 ```python
-	TARGET_ACCESS_ADDRESS = 0x94C92229
-	LOG_HANDLE = 0x003B
+TARGET_ACCESS_ADDRESS = 0x94C92229
+LOG_HANDLE = 0x003B
 ```
 Now we run the python script [*Extract_Fragments.py*](Extract_Fragments.py).
 
