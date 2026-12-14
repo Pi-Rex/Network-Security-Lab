@@ -14,7 +14,7 @@ We use this Wireshark filter to display the BLE advertising packets sent:
 	btle.advertising_address == c4:7c:8d:19:29:fd
 
 Inspecting the Bluetooth Low Energy Link Layer -> Link Layer Data -> Access Address the CONNECT_IND packet
-We find as Access Address 
+we find as Access Address 
 	
 	0x94C92229 
 to be replaced in the python script.
@@ -22,11 +22,11 @@ to be replaced in the python script.
 	# In the python file:
 	TARGET_ACCESS_ADDRESS = 0x94C92229
 
-Wireshark filter:
+We use this Wireshark filter to displays only the Read By Type Response packets belonging to the BLE connection identified by access address:
 
 	btle.access_address == 0x94c92229 && btatt.opcode == 0x09
 
-We expand the packet 26 and find as Characteristic Value Handle 0x003b associated to the UUID 6e400001-b5a3-f393-e0a9-e50e24dc4179.
+We expand the packet 26 and we find as Characteristic Value Handle 0x003b associated to the Service UUID 6e400001-b5a3-f393-e0a9-e50e24dc4179.
 Replace the Characteristic Value Handle 0x003b in LOG_HANDLE in the python script.
 
 	#In the python file:
