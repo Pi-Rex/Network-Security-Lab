@@ -1,4 +1,4 @@
-# Key reinstallation
+# GATT log
 ### Follow these steps to arrive at the solution.
 
 We use this Wireshark filter to find the target sensor:
