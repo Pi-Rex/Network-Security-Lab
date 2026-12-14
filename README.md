@@ -18,7 +18,7 @@ Network-Security-Lab/
 │   │   ├── TCP_Server.py
 │   │   └── README.md
 │   │
-│   └── HTTP: mini API/
+│   ├── HTTP: mini API/
 │   │   ├── HTTP_Server.py
 │   │   └── README.md
 │   │ 
@@ -63,10 +63,17 @@ Network-Security-Lab/
 │       └── XOR.py
 │
 ├── Lab-4/
-│   ├── [GATT log/](Lab-4/GATT%20log/)
-│   └── [Smart lock/](Lab-4/Smart%20lock/)
+│   ├── GATT log/
+│   |   ├── Guide.md
+│   |   ├── capture-5.pcap
+│   |   └── Extract_Fragments.py
+|   |
+│   └── Smart lock/
+│       ├── Guide.md
+│       ├── capture-5.pcap
+│       └── Smart_lock_server.py
 │
-└── README.md
+├── README.md
 │
 └── Environment.yaml
 ```
