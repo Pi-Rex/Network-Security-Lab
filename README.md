@@ -82,6 +82,7 @@ Depending on the nature of the task, you may find:
 
 - **Source code:** Python scripts developed to automate the analysis or solve the exercise.
 - **Guide:** A schematic guide that illustrate the steps done to obtain the solution.
+- **Other files** needed to solve the exercise.
 
 ## Tools and Technologies
 
