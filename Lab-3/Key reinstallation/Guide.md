@@ -1,4 +1,7 @@
-tshark command:
+# Key reinstallation
+### Follow these steps to arrive at the solution.
+
+We run this tshark command:
 
 	tshark -r capture-5.pcap -Y "eapol" `
 	-T fields `
@@ -9,7 +12,20 @@ tshark command:
 	-e eapol.keydes.replay_counter `
 	-e wlan.fc.retry
 
-or use the wireshark filter
+We obtain:
+
+	32      00:1a:1e:6d:ef:9b       8c:85:90:6d:80:57       1       1       False
+	33      8c:85:90:6d:80:57       00:1a:1e:6d:ef:9b       2       1       False
+	34      00:1a:1e:6d:ef:9b       8c:85:90:6d:80:57       3       2       False
+	35      8c:85:90:6d:80:57       00:1a:1e:6d:ef:9b       4       2       False
+	194     00:1a:1e:6d:ef:9b       3c:22:fb:22:e8:cb       1       1       False
+	195     3c:22:fb:22:e8:cb       00:1a:1e:6d:ef:9b       2       1       False
+	196     00:1a:1e:6d:ef:9b       3c:22:fb:22:e8:cb       3       2       False
+	197     3c:22:fb:22:e8:cb       00:1a:1e:6d:ef:9b       4       2       False
+	364     00:1a:1e:6d:ef:9b       8c:85:90:6d:80:57       3       3       False
+	365     8c:85:90:6d:80:57       00:1a:1e:6d:ef:9b       4       3       False
+
+Or we can do the same using this wireshark filter
 
 	eapol
 end search for the destination address of the message 3
@@ -34,7 +50,7 @@ The python configuration will be:
 	frame_number_1 = 206
 	frame_number_2 = 455
 
-Running the python script XOR.py we are able to retrieve the flag.
+Running the python script *XOR.py* we are able to retrieve the flag.
 
 Result:
 
