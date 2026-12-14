@@ -8,6 +8,7 @@ We find for "Sent Write Request" a Handle =0x0037 (COMMAND_HANDLE in the python 
 We find for "Rcvd Handle Value Notification" Handle = 0x0039 (STATUS_HANDLE in the python script).
 	
 ```python
+# In python
 COMMAND_HANDLE = 0x0037
 STATUS_HANDLE = 0x0039
 ```
