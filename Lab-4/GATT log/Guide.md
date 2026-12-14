@@ -18,9 +18,9 @@ we find as Access Address
 	
 	0x94C92229 
 to be replaced in the python script.
-
-	# In the python file:
-	TARGET_ACCESS_ADDRESS = 0x94C92229
+```python
+TARGET_ACCESS_ADDRESS = 0x94C92229
+```
 
 We use this Wireshark filter to displays only the Read By Type Response packets belonging to the BLE connection identified by access address:
 
@@ -28,15 +28,14 @@ We use this Wireshark filter to displays only the Read By Type Response packets 
 
 We expand the packet 26 and we find as Characteristic Value Handle 0x003b associated to the Service UUID 6e400001-b5a3-f393-e0a9-e50e24dc4179.
 Replace the Characteristic Value Handle 0x003b in LOG_HANDLE in the python script.
-
-	#In the python file:
-	LOG_HANDLE = 0x003B
-
+```python
+LOG_HANDLE = 0x003B
+```
 Final python configuration:
-
+```python
 	TARGET_ACCESS_ADDRESS = 0x94C92229
 	LOG_HANDLE = 0x003B
-
+```
 Now we run the python script [*Extract_Fragments.py*](Extract_Fragments.py).
 
 Analyzing the result of the python script:
