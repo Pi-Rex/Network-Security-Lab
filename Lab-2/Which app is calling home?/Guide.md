@@ -1,6 +1,6 @@
-# Guide
-## Which app is calling home?
-tshark command:
+# Which app is calling home?
+### Follow theese steps to arrive at the solution.
+We run this tshark command:
     
     tshark -r capture-5.pcap `
     -Y "tls.handshake.type == 1" `
@@ -11,18 +11,17 @@ tshark command:
     -e tls.handshake.extensions_server_name `
     -e tls.handshake.ja4 `
     > clienthello.txt
-It creates a file clienthello.txt were we can find the extracted informations.
+It creates a file *clienthello.txt* were we can find the extracted informations.
 
-We search 
+To find the reference connection we search in *clienthello.txt*:
 
     syncbridge.example 
     
-to find the reference connection.
 The reference fingerprint is:
 
     t13d1516h2_8daaf6152771_9829734ff3cf
 
-tshark command:
+To see the other domains that used this fingerprint we run this tshark command:
     
     tshark -r capture-5.pcap `
     -Y "tls.handshake.type == 1" `
