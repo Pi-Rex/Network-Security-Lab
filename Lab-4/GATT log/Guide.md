@@ -1,8 +1,13 @@
-Wireshark filter to find the target sensor:
+# Key reinstallation
+### Follow these steps to arrive at the solution.
+
+We use this Wireshark filter to find the target sensor:
 
 	btcommon.eir_ad.entry.device_name == "ENV-MeetingRoom"
 
-Source: LynxInnovati_9:29:fd (c4:7c:8d:19:29:fd)
+Source: 
+
+	LynxInnovati_9:29:fd (c4:7c:8d:19:29:fd)
 
 Wireshark filter:
 
@@ -58,4 +63,6 @@ Analyzing the result of the python script:
 	2026-11-24T19:00Z MeetingRoom T=20.5C H=52% CO2=1199ppm
 	2026-11-24T20:00Z MeetingRoom T=21.0C H=49% CO2=1157ppm
 
-We are able to retrieve the flag netsec{d099ad383654593d3334e593a0664915}
+We are able to retrieve the flag 
+
+	netsec{d099ad383654593d3334e593a0664915}
