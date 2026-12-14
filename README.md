@@ -15,28 +15,25 @@ Network-Security-Lab/
 │
 ├── Lab-1/
 │   ├── TCP: line-based server/
-│   │   ├── TCP_Server.py
-│   │   └── README.md
+│   │   └── TCP_Server.py
 │   │
 │   ├── HTTP: mini API/
-│   │   ├── HTTP_Server.py
-│   │   └── README.md
+│   │   └── HTTP_Server.py
 │   │ 
 │   ├── HTTPS: TLS, session and mTLS/
 │   │   ├── HTTPs_server.py
 │   │   ├── ca.crt
 │   │   ├── server.crt
-│   │   ├── server.key
-│   │   └── README.md
+│   │   └── server.key
 │   │
 │   ├── HTTP3: QUIC/
 │   │   ├── QUIC_Server.py
 │   │   ├── cert.pem
-│   │   ├── key.pem
-│   │   └── README.md
+│   │   └── key.pem
 │   │
 │   └── Onion: hidden service/
 │       ├── TOR.py
+│       ├── torrc.txt
 │       └── README.md
 │
 ├── Lab-2/
@@ -48,8 +45,7 @@ Network-Security-Lab/
 │   └── Which app is calling home?/
 │       ├── Guide.md
 │       ├── capture-5.pcap
-│       ├── clienthello.txt
-│       └── README.md
+│       └── clienthello.txt
 │
 ├── Lab-3/
 │   ├── Crack the office Wi-Fi/
