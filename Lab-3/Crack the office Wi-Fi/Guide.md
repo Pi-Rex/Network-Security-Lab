@@ -1,6 +1,9 @@
-Convert the capture-5.pcap in hc22000 file
+# Crack the office Wi-Fi
+### Follow these steps to arrive at the solution.
 
-To start the hashcat crack open the terminal in the Hashcat's folder end run this prompt:
+First we convert *capture-5.pcap* in a .hc22000 file called *capture.hc22000* (you can find the converted file in the folder).
+
+To start the hashcat crack we open the terminal in the Hashcat's folder and we run this prompt:
 	
 	.\hashcat.exe -m 22000 -a 3 .\capture.hc22000 'Acme?d?d?d?d?d?d'
 
@@ -8,7 +11,7 @@ Command to show the result
 	
 	.\hashcat.exe -m 22000 .\capture.hc22000 --show
 
-Hashcat result
+Hashcat result:
 
 	Optimizers applied:
 	* Zero-Byte
@@ -37,7 +40,7 @@ Hashcat result
 	Candidate.Engine.: Device Generator
 	Candidates.#01...: Acme196273 -> Acme739738
 
- The fifth field contains the SSID in hexadecimal:
+The fifth field contains the SSID in hexadecimal:
 
 	41636d652d57694669
 
@@ -50,14 +53,13 @@ We find 2 possible passwords associated to the SSID Acme-WiFi:
 	Acme457020
 	Acme170277
 
-We decrypt the packets and search the key
-In wireshark we go in 
+We decrypt the packets and search the key. To do that in wireshark we go in:
 	
 	Edit → Preferences → Protocols → IEEE 802.11
 
 We filter the HTTP REQUESTS using the Wireshark filter:
 	
 	http.request
-The one with the command POST gives us the flag 
+The one with the command POST gives us the flag.
 
 	netsec{07b881c90055562ab574a0441c36922a}
