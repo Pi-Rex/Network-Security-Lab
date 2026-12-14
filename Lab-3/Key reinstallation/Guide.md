@@ -36,20 +36,20 @@ The MAC address of the CLIENT associated to the retransmitted message is:
 
 	8c:85:90:6d:80:57
 
-Now we find the reused CCMP packet numbers identifing the employee traffic using this Wireshark filter:
+We identify the frames with reused CCMP packet numbers belonging to the employee's client using the following Wireshark filter:
 
 	wlan.fc.protected == 1 && wlan.ta == 8c:85:90:6d:80:57
--> wlan.ta == CLIENT_MAC
 
-We have to chose the two frames with same CCMP Initialization Vector and same source address with major difference of length.
-In this case the frame 206 and frame 455.
+We compare the CCMP packet numbers of the resulting frames and then select frames 206 and 455, which share the same PN and have a suitable payload overlap for the known-plaintext attack.
 
-The python configuration will be:
+We configure the Python script with the following frame numbers:
 
-	frame_number_1 = 206
-	frame_number_2 = 455
+```python
+frame_number_1 = 206
+frame_number_2 = 455
+```
 
-Running the python script [*XOR.py*](XOR.py) we are able to retrieve the flag.
+By running the Python script [XOR.py](XOR.py), we recovered the employee's login credentials.
 
 Result:
 
