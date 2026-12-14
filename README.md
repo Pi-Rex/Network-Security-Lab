@@ -81,8 +81,8 @@ Each exercise folder contains the resources needed to understand and reproduce i
 Depending on the nature of the task, you may find:
 
 - **Source code:** Python scripts developed to automate the analysis or solve the exercise.
-- **Guide:** A schematic guide that illustrate the steps done to obtain the solution.
-- **Other files** needed to solve the exercise.
+- **Guides:** Schematic guides illustrating the steps taken to obtain the solution.
+- **Additional files:** Files required to solve the exercises, such as packet captures and configuration files.
 
 ## Tools and Technologies
 
