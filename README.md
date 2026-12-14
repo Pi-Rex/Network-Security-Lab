@@ -101,9 +101,8 @@ The exercises make use of different tools and technologies, including:
 ## How to Use This Repository
 
 1. Navigate to the folder corresponding to the exercise you are interested in.
-2. Read the exercise documentation to understand the objective and the proposed solution.
-3. Check the source code and install any required dependencies.
-4. Follow the documented commands and analysis steps to reproduce the results.
+2. Check the source code and install any required dependencies.
+3. Follow the documented commands and analysis steps to reproduce the results.
 
 **Note:** Some exercises require the original network capture files (`.pcap`) or other input files. These should be placed in the appropriate exercise folder before running the scripts.
 
