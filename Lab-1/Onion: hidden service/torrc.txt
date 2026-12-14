@@ -1,0 +1,14 @@
+# Tor working directory
+DataDirectory "/tor/runtime-data"
+
+# GeoIP database files
+GeoIPFile "/tor/data/geoip"
+GeoIPv6File "/tor/data/geoip6"
+
+# Local SOCKS proxy
+SocksPort 127.0.0.1:9050
+
+# Onion service configuration
+HiddenServiceDir "/TOR/tor/hidden_service"
+HiddenServiceVersion 3
+HiddenServicePort 80 127.0.0.1:8090
