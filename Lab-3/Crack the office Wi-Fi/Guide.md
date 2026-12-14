@@ -1,7 +1,7 @@
 # Crack the office Wi-Fi
 ### Follow these steps to arrive at the solution.
 
-First we convert *capture-5.pcap* [*capture-5.pcap*](capture-5.pcap) in a `.hc22000` file called [*capture.hc22000*](capture.hc22000) (you can find the converted file in the folder).
+First we convert [*capture-5.pcap*](capture-5.pcap) in a `.hc22000` file called [*capture.hc22000*](capture.hc22000) (you can find the converted file in the folder).
 
 We put *capture.hc22000* in the Hashcat's folder.
 
