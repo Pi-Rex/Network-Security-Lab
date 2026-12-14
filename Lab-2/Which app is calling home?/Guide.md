@@ -1,5 +1,5 @@
 # Which app is calling home?
-### Follow theese steps to arrive at the solution.
+### Follow these steps to arrive at the solution.
 We run this tshark command:
     
     tshark -r capture-5.pcap `
