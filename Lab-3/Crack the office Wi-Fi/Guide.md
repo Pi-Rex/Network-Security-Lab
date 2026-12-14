@@ -54,8 +54,10 @@ We find 2 possible passwords associated to the SSID Acme-WiFi:
 	
 	Acme457020
 	Acme170277
+Trying the two keys we'll find that the correct one is:
 
-We decrypt the packets and search the key. To do that in wireshark we go in:
+	Acme457020
+We decrypt the packets. To do that in wireshark we go in:
 	
 	Edit → Preferences → Protocols → IEEE 802.11
 
