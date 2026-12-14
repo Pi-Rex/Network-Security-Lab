@@ -1,3 +1,3 @@
-# Onion: hidden service
-In order to solve the exercise is needed in addition to running the python script [*TOR.py*](TOR.py) to run a onion server using TOR using
-the configuration in the [torrc.txt](torrc.txt) file.
+# Onion: Hidden Service
+
+To solve this exercise, in addition to running the Python script [*TOR.py*](TOR.py), you need to run a Tor server using the configuration specified in the [*torrc.txt*](torrc.txt) file.
