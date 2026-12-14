@@ -49,7 +49,7 @@ The python configuration will be:
 	frame_number_1 = 206
 	frame_number_2 = 455
 
-Running the python script [XOR.py](XOR.py) we are able to retrieve the flag.
+Running the python script [*XOR.py*](XOR.py) we are able to retrieve the flag.
 
 Result:
 
