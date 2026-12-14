@@ -75,7 +75,7 @@ Network-Security-Lab/
 │
 ├── README.md
 │
-└── Environment.yaml
+└── environment.yaml
 ```
 
 ## Exercises
@@ -84,18 +84,17 @@ Each exercise folder contains the resources needed to understand and reproduce i
 
 Depending on the nature of the task, you may find:
 
-- **Source code:** Python scripts or other code developed to automate the analysis or solve the exercise.
-- **Guide** A schematic guide that illustrate the steps done to obtain the solution.
-
-When an exercise requires packet inspection, the documentation focuses on the relevant steps rather than simply providing the final answer. This makes it easier to reproduce the analysis independently.
+- **Source code:** Python scripts developed to automate the analysis or solve the exercise.
+- **Guide:** A schematic guide that illustrate the steps done to obtain the solution.
 
 ## Tools and Technologies
 
 The exercises make use of different tools and technologies, including:
 
-- **Python** – scripting, automation, and network traffic analysis.
+- **Python** – scripting, automation, and network traffic analysis. In the file *envinment.yaml* you can find the libraries needed to compile the scripts.
 - **Wireshark** – graphical packet inspection and protocol analysis.
 - **TShark** – command-line packet analysis and filtering.
+- **Hashcat** – command-line password cracker (needed only for the Lab-3/Crack the office Wi-Fi).
 - **Networking and security protocols** – TCP/IP, TLS, HTTPS, QUIC, WPA2, Bluetooth Low Energy (BLE), and others.
 
 ## How to Use This Repository
